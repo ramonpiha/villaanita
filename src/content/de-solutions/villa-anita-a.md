@@ -69,9 +69,9 @@ highlights:
 
 📍 **Zweite Etage (kein Aufzug)**
 
-Diese **geräumige Wohnung** befindet sich im **zweiten Stock der Villa Anita** und ist ideal für **1–5 Personen (+2)**, perfekt für Familien oder kleine Gruppen, die den Komfort eines völlig unabhängigen Raumes in Bozen suchen.
+Diese **geräumige Wohnung** befindet sich im **zweiten Stock der Villa Anita** und ist ideal für **1–6 Personen**, perfekt für Familien oder kleine Gruppen, die den Komfort eines völlig unabhängigen Raumes in Bozen suchen.
 
-🛏️ Die Wohnung verfügt über ein **Doppelzimmer** und ein **Wohnzimmer** mit einem zusätzlichen **Schlafsofa**, das ausreichend Platz für alle Gäste bietet.
+🛏️ Die Wohnung verfügt über ein **Doppelzimmer** und ein **Wohnzimmer** mit einem **Doppel-Schlafsofa**, einem **Schlafsessel für zwei Personen** und einem **Einzelbett**, das ausreichend Platz für alle Gäste bietet.
 
 🍳 Die **voll ausgestattete Küche** ermöglicht es Ihnen, Ihre eigenen Mahlzeiten in völliger Autonomie zuzubereiten, mit allen notwendigen Kochutensilien, Kühlschrank, Kaffeemaschine und Mikrowelle.
 

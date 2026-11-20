@@ -69,9 +69,9 @@ highlights:
 
 📍 **Secondo piano (senza ascensore)**
 
-Questo **ampio appartamento** si trova al **secondo piano di Villa Anita** ed è ideale per **1–5 persone (+2)**, perfetto per famiglie o piccoli gruppi che desiderano il comfort di uno spazio completamente indipendente a Bolzano.
+Questo **ampio appartamento** si trova al **secondo piano di Villa Anita** ed è ideale per **1–6 persone**, perfetto per famiglie o piccoli gruppi che desiderano il comfort di uno spazio completamente indipendente a Bolzano.
 
-🛏️ L'appartamento dispone di una **camera da letto matrimoniale** e un **soggiorno** con **divano letto** aggiuntivo, offrendo ampio spazio per tutti gli ospiti.
+🛏️ L'appartamento dispone di una **camera da letto matrimoniale** e un **soggiorno** con **divano letto matrimoniale**, **poltrona letto matrimoniale** e un **letto singolo**, offrendo ampio spazio per tutti gli ospiti.
 
 🍳 La **cucina completamente attrezzata** permette di preparare i propri pasti in totale autonomia, con tutti gli utensili necessari, frigorifero, macchina da caffè e forno a microonde.
 

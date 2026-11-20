@@ -69,9 +69,9 @@ highlights:
 
 📍 **Second floor (no elevator)**
 
-This **spacious apartment** is located on the **second floor of Villa Anita** and is ideal for **1–5 people (+2)**, perfect for families or small groups looking for the comfort of a completely independent space in Bolzano.
+This **spacious apartment** is located on the **second floor of Villa Anita** and is ideal for **1–6 people**, perfect for families or small groups looking for the comfort of a completely independent space in Bolzano.
 
-🛏️ The apartment features a **double bedroom** and a **living room** with an additional **sofa bed**, offering ample space for all guests.
+🛏️ The apartment features a **double bedroom** and a **living room** with a **double sofa bed**, **double armchair bed** and a **single bed**, offering ample space for all guests.
 
 🍳 The **fully equipped kitchen** allows you to prepare your own meals in complete autonomy, with all necessary utensils, fridge, coffee machine and microwave oven.
 
