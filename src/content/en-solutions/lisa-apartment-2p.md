@@ -22,6 +22,10 @@ images:
   - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-14.avif"
   - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-15.avif"
   - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-16.avif"
+  - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-17.avif"
+  - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-18.avif"
+  - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-19.avif"
+  - "/images/solutions/lisa-apartments/2p/lisa-apartment-2p-20.avif"
 location: "Second floor (no elevator) – Via dei Portici 71, Pedestrian old town, Bolzano"
 amenities:
   - "🛏️ Up to 4 sleeping places"

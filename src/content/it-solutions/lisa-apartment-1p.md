@@ -14,9 +14,6 @@ images:
   - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-6.avif"
   - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-7.avif"
   - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-8.avif"
-  - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-9.avif"
-  - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-10.avif"
-  - "/images/solutions/lisa-apartments/1p/lisa-apartment-1p-11.avif"
 location: "Primo piano (senza ascensore) – Via dei Portici 71, Centro storico pedonale, Bolzano"
 amenities:
   - "🛏️ Letto matrimoniale + poltrona letto"
